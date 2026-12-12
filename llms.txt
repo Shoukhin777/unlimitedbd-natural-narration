@@ -1,0 +1,18 @@
+# UnlimitedBD Natural Narration
+
+> Prepare bounded narration segments and optionally synthesize local WAV speech using an operator-installed Piper executable and licensed voice model.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Text segments and pauses, plus optional trusted Piper executable and voice model.
+
+Outputs: Speech plan or synthesized WAV segments with verified PCM format and lengths.
+
+Limits: Voice quality depends on the selected model. No voice cloning, model downloads or claim of human indistinguishability. Piper and model licenses are separate. Synthesis requires local installation.

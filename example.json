@@ -1,0 +1,14 @@
+{
+  "segments": [
+    {
+      "id": "intro",
+      "text": "Welcome to this demonstration.",
+      "pause_ms": 250
+    },
+    {
+      "id": "end",
+      "text": "Thank you for watching.",
+      "pause_ms": 0
+    }
+  ]
+}
